@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12 - 2026-12-10
+
+- Update base image to [Congatudo 2026.12.0](https://github.com/knuspel/Congatudo/releases/tag/2026.12.0)
+- Add native edge cleaning, zone/segment iteration support, safer stop handling, and faster Wi-Fi scans
+
 ## 2026.10 - 2026-10-22
 
 - Update base image to [Congatudo 2026.10.0](https://github.com/knuspel/Congatudo/releases/tag/2026.10.0)

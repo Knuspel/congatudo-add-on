@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.3 - 2026-12-10
+
+- Update base image to [Congatudo 2026.12.3](https://github.com/knuspel/Congatudo/releases/tag/2026.12.3)
+- Build-fix release with the 2026.12.2 segment fixes and updated docs
+
 ## 2026.12.2 - 2026-12-10
 
 - Update base image to [Congatudo 2026.12.2](https://github.com/knuspel/Congatudo/releases/tag/2026.12.2)

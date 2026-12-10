@@ -1,4 +1,4 @@
-FROM ghcr.io/knuspel/congatudo:homeassistant-2026.12.0
+FROM ghcr.io/knuspel/congatudo:homeassistant-2026.12.1
 
 # Change user to root
 USER root

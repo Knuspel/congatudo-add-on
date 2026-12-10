@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.1 - 2026-12-10
+
+- Update base image to [Congatudo 2026.12.1](https://github.com/knuspel/Congatudo/releases/tag/2026.12.1)
+- Fix missing Cecotec segment areas and make segment labels clickable
+
 ## 2026.12 - 2026-12-10
 
 - Update base image to [Congatudo 2026.12.0](https://github.com/knuspel/Congatudo/releases/tag/2026.12.0)

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.2 - 2026-12-10
+
+- Update base image to [Congatudo 2026.12.2](https://github.com/knuspel/Congatudo/releases/tag/2026.12.2)
+- Fill hollow Cecotec segments so their rooms render and can be selected
+
 ## 2026.12.1 - 2026-12-10
 
 - Update base image to [Congatudo 2026.12.1](https://github.com/knuspel/Congatudo/releases/tag/2026.12.1)

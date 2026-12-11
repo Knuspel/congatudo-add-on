@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.4 - 2026-12-11
+
+- Update base image to [Congatudo 2026.12.4](https://github.com/knuspel/Congatudo/releases/tag/2026.12.4)
+- Fix event interactions, including accepting or rejecting a pending map change
+
 ## 2026.12.3 - 2026-12-10
 
 - Update base image to [Congatudo 2026.12.3](https://github.com/knuspel/Congatudo/releases/tag/2026.12.3)

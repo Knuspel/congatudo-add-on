@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.6 - 2026-12-11
+
+- Update base image to [Congatudo 2026.12.6](https://github.com/knuspel/Congatudo/releases/tag/2026.12.6)
+- Fix the modern robot icon rendering in the menu and its size on the map
+
 ## 2026.12.5 - 2026-12-11
 
 - Update base image to [Congatudo 2026.12.5](https://github.com/knuspel/Congatudo/releases/tag/2026.12.5)

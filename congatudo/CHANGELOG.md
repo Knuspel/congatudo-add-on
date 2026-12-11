@@ -1,9 +1,14 @@
 # Changelog
 
+## 2026.12.8 - 2026-12-11
+
+- Update base image to [Congatudo 2026.12.8](https://github.com/knuspel/Congatudo/releases/tag/2026.12.8)
+- Fix event interaction payloads and make pending-map dismissal non-blocking
+
 ## 2026.12.7 - 2026-12-11
 
-- Update base image to [Congatudo 2026.12.7](https://github.com/knuspel/Congatudo/releases/tag/2026.12.7)
 - Use the detailed robot icon in the menu; keep the modern map icon
+- **Superseded by 2026.12.8:** the container build did not complete
 
 ## 2026.12.6 - 2026-12-11
 

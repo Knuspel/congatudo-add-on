@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.5 - 2026-12-11
+
+- Update base image to [Congatudo 2026.12.5](https://github.com/knuspel/Congatudo/releases/tag/2026.12.5)
+- Sync with upstream and add configurable map measurement and zone-order labels
+
 ## 2026.12.4 - 2026-12-11
 
 - Update base image to [Congatudo 2026.12.4](https://github.com/knuspel/Congatudo/releases/tag/2026.12.4)
